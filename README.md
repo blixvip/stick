@@ -283,7 +283,15 @@ Bug reports, ideas, translations and pull requests are welcome. Read [CONTRIBUTI
 
 Thank you to everyone who has helped build Stick. New here? Read [CONTRIBUTING.md](CONTRIBUTING.md) and pick one of the [good first issues](https://github.com/blixvip/stick/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22).
 
+<!-- contributors:start -->
+Everyone outside the core team who has had a pull request merged, most merged PRs first. Thank you all. 🙏
+
+| | Contributor | PRs | What they shipped |
+| --- | --- | ---: | --- |
+| <img src="https://github.com/Aaqibhafeezkhan.png?size=64" width="32" height="32" alt=""> | [@Aaqibhafeezkhan](https://github.com/Aaqibhafeezkhan) | 1 | [#18](https://github.com/blixvip/stick/pull/18) Fix safeName output validation |
+
 <a href="https://github.com/blixvip/stick/graphs/contributors"><img src="https://contrib.rocks/image?repo=blixvip/stick" alt="Contributors" /></a>
+<!-- contributors:end -->
 
 <!-- more-from-blixvip:start -->
 ## More from blixvip
